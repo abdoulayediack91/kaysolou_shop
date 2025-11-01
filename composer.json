@@ -1,0 +1,8 @@
+{
+  "name": "kaysolou/kaysolou_shop",
+  "description": "Boutique KAYSOLU - projet local",
+  "require": {
+    "php": ">=7.2",
+    "phpmailer/phpmailer": "^6.6"
+  }
+}
